@@ -1,56 +1,50 @@
-# Welcome to your Expo app 👋
+# TUGENDANE
+### No learner left behind.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**TUGENDANE** is an AI-powered personalised learning platform designed to support secondary school students in Rwanda. It helps learners understand concepts, identify gaps in their knowledge, and build confidence through interactive, bilingual learning support.
 
-## Get started
+The name *TUGENDANE* means **"Let's go together"** in Kinyarwanda, reflecting our belief that every learner deserves the support they need to succeed.
 
-1. Install dependencies
+## Our Mission
 
-   ```bash
-   npm install
-   ```
+To make quality, personalised education more accessible by helping students learn at their own pace, in a language they understand, without leaving anyone behind.
 
-2. Start the app
+## Key Features
 
-   ```bash
-   npx expo start
-   ```
+- **AI Learning Tutor:** Provides step-by-step explanations and guides students towards understanding rather than simply giving answers.
+- **Kinyarwanda Translation:** Helps learners understand explanations in Kinyarwanda while retaining important academic terminology.
+- **Personalised Learning:** Aims to identify knowledge gaps and adapt learning support to individual needs.
+- **Misconception Detection:** Designed to identify errors in students' reasoning and help them correct misunderstandings.
+- **Accessible Learning:** Built with the goal of making learning support more inclusive and accessible.
 
-In the output, you'll find options to open the app in a
+*Note: Some features are part of the planned development roadmap and are not yet fully implemented.*
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Technology Stack
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+| Component | Technology |
+|---|---|
+| Frontend | React Native, Expo |
+| Programming Language | TypeScript |
+| Backend | Python, FastAPI |
+| AI Integration | Google Gemini API |
+| Database | SQLite (initial development) |
 
-## Get a fresh project
+## Getting Started
 
-When you're ready, run:
+### Prerequisites
+
+- Node.js and npm
+- Python
+- Git
+
+### 1. Clone the repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/Inyange-P/TUGENDANE.git
+cd TUGENDANE
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+### 2. Set up the frontend
 
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm
