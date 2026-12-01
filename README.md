@@ -47,4 +47,79 @@ cd TUGENDANE
 ### 2. Set up the frontend
 
 ```bash
-npm
+npm install
+npx expo start --web
+```
+
+### 3. Set up the backend
+
+Open a separate terminal:
+
+```bash
+cd backend
+python -m venv venv
+```
+
+Activate the virtual environment.
+
+**Windows PowerShell:**
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Install the backend dependencies:
+
+```bash
+pip install fastapi uvicorn python-dotenv google-genai
+```
+
+### 4. Configure the API key
+
+Create a `.env` file inside the `backend` directory:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Never commit your API key or share your `.env` file publicly.
+
+### 5. Start the backend
+
+```bash
+uvicorn main:app --reload
+```
+
+The backend will run at:
+
+`http://127.0.0.1:8000`
+
+API documentation:
+
+`http://127.0.0.1:8000/docs`
+
+## Project Vision
+
+TUGENDANE aims to move beyond traditional question-and-answer tutoring by understanding how students think, identifying where they struggle, and providing targeted support.
+
+Our long-term vision includes:
+
+- Curriculum-based AI learning resources.
+- Personalised learning pathways.
+- Teacher insights into classroom learning gaps.
+- Offline access to selected learning materials.
+- Expanded bilingual educational support.
+
+## Contributing
+
+Contributions, ideas, and feedback are welcome as the project develops.
+
+## Developer
+
+**Inyange Providence**
+
+GitHub: [@Inyange-P](https://github.com/Inyange-P)
+
+---
+
+**TUGENDANE — No learner left behind.**
